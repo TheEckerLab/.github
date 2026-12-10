@@ -7,7 +7,7 @@
 <h1 align="center">The Ecker Lab</h1>
 
 <p align="center">
-  Genomic Analysis Laboratory · Salk Institute for Biological Studies · Howard Hughes Medical Institute<br>
+  Genomic Analysis Laboratory · Salk Institute for Biological Studies<br>
   <a href="https://theeckerlab.github.io/">🌐 Website</a> ·
   <a href="https://theeckerlab.github.io/pages/people.html">👥 People</a> ·
   <a href="https://theeckerlab.github.io/pages/publications.html">📄 Publications</a> ·
